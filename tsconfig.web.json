@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "jsx": "preserve",
+    "outDir": "./out",
+    "paths": {
+      "@/*": ["./src/renderer/src/*"],
+      "@weights/*": ["./src/weights/*"]
+    }
+  },
+  "include": [
+    "src/renderer/src/**/*",
+    "src/weights/**/*"
+  ]
+}
